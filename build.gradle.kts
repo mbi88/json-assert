@@ -9,7 +9,7 @@ plugins {
     id("jacoco")
     id("maven-publish")
     id("code-quality")
-    id("com.github.spotbugs") version "6.5.1"
+    id("com.github.spotbugs") version "6.5.15"
 }
 
 group = "com.mbi"
